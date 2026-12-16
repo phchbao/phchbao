@@ -1,9 +1,7 @@
+<h1 align="center">Phan Chí Bảo</h1>
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f4f8a,100:2f66d0&height=180&section=header&text=Phan%20Ch%C3%AD%20B%E1%BA%A3o&fontSize=42&fontColor=ffffff&desc=Full-stack%20Developer&descAlignY=70&animation=fadeIn" alt="Phan Chí Bảo — Full-stack Developer">
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F66D0&center=true&vCenter=true&width=600&lines=React+%C2%B7+NestJS+%C2%B7+GraphQL+%C2%B7+PostgreSQL;Manufacturing+ERP%2C+MES+and+WMS;Spec-first+with+AI+coding+tools" alt="React · NestJS · GraphQL · PostgreSQL">
+  <b>Full-stack Developer</b> · React · NestJS · GraphQL · PostgreSQL<br>
+  Manufacturing ERP, MES and WMS systems · Ho Chi Minh City, Vietnam
 </p>
 
 <p align="center">
@@ -77,6 +75,3 @@ const bao = {
   <img src="https://streak-stats.demolab.com?user=phchbao&hide_border=true&theme=transparent&ring=2f66d0&fire=2f66d0&currStreakLabel=2f66d0" alt="GitHub streak">
 </p>
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f4f8a,100:2f66d0&height=100&section=footer" alt="">
-</p>
