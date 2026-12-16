@@ -1,4 +1,4 @@
-### Hi, I'm Bảo 👋
+### Hi, I'm Baro 👋
 
 Full-stack developer working on **manufacturing ERP, MES and WMS** systems for foreign clients.
 I build both the screens and the services behind them, and work closely with BA and QA from requirements to release.
