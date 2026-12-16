@@ -10,14 +10,25 @@ I build both the screens and the services behind them, and work closely with BA 
 
 #### Frontend
 
-<img src="https://skillicons.dev/icons?i=react,ts,nextjs,vite,tailwind&theme=light" height="40" alt="React, TypeScript, Next.js, Vite, Tailwind CSS">
+<a href="https://react.dev" target="_blank"><img src="https://skillicons.dev/icons?i=react&theme=light" height="40" alt="React" title="React"></a>
+<a href="https://www.typescriptlang.org" target="_blank"><img src="https://skillicons.dev/icons?i=ts&theme=light" height="40" alt="TypeScript" title="TypeScript"></a>
+<a href="https://nextjs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nextjs&theme=light" height="40" alt="Next.js" title="Next.js"></a>
+<a href="https://vitejs.dev" target="_blank"><img src="https://skillicons.dev/icons?i=vite&theme=light" height="40" alt="Vite" title="Vite"></a>
+<a href="https://tailwindcss.com" target="_blank"><img src="https://skillicons.dev/icons?i=tailwind&theme=light" height="40" alt="Tailwind CSS" title="Tailwind CSS"></a>
 
 #### Backend & Database
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,graphql,postgres&theme=light" height="40" alt="Node.js, NestJS, GraphQL, PostgreSQL">
+<a href="https://nodejs.org" target="_blank"><img src="https://skillicons.dev/icons?i=nodejs&theme=light" height="40" alt="Node.js" title="Node.js"></a>
+<a href="https://nestjs.com" target="_blank"><img src="https://skillicons.dev/icons?i=nestjs&theme=light" height="40" alt="NestJS" title="NestJS"></a>
+<a href="https://graphql.org" target="_blank"><img src="https://skillicons.dev/icons?i=graphql&theme=light" height="40" alt="GraphQL" title="GraphQL"></a>
+<a href="https://www.postgresql.org" target="_blank"><img src="https://skillicons.dev/icons?i=postgres&theme=light" height="40" alt="PostgreSQL" title="PostgreSQL"></a>
 
 #### Testing & Tools
 
-<img src="https://skillicons.dev/icons?i=vitest,jest,postman,gitlab,figma&theme=light" height="40" alt="Vitest, Jest, Postman, GitLab, Figma">
+<a href="https://vitest.dev" target="_blank"><img src="https://skillicons.dev/icons?i=vitest&theme=light" height="40" alt="Vitest" title="Vitest"></a>
+<a href="https://jestjs.io" target="_blank"><img src="https://skillicons.dev/icons?i=jest&theme=light" height="40" alt="Jest" title="Jest"></a>
+<a href="https://www.postman.com" target="_blank"><img src="https://skillicons.dev/icons?i=postman&theme=light" height="40" alt="Postman" title="Postman"></a>
+<a href="https://about.gitlab.com" target="_blank"><img src="https://skillicons.dev/icons?i=gitlab&theme=light" height="40" alt="GitLab" title="GitLab"></a>
+<a href="https://www.figma.com" target="_blank"><img src="https://skillicons.dev/icons?i=figma&theme=light" height="40" alt="Figma" title="Figma"></a>
 
-<sub>Also: Playwright · Ant Design · Apollo Client · gRPC · TypeORM</sub>
+<sub>Also: <a href="https://playwright.dev">Playwright</a> · <a href="https://ant.design">Ant Design</a> · <a href="https://www.apollographql.com/docs/react/">Apollo Client</a> · <a href="https://grpc.io">gRPC</a> · <a href="https://typeorm.io">TypeORM</a></sub>
