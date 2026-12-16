@@ -18,4 +18,6 @@ I build both the screens and the services behind them, and work closely with BA 
 
 #### Testing & Tools
 
-<img src="https://skillicons.dev/icons?i=vitest,jest,playwright,postman,gitlab,figma&theme=light" height="40" alt="Vitest, Jest, Playwright, Postman, GitLab, Figma">
+<img src="https://skillicons.dev/icons?i=vitest,jest,postman,gitlab,figma&theme=light" height="40" alt="Vitest, Jest, Postman, GitLab, Figma">
+
+<sub>Also: Playwright · Ant Design · Apollo Client · gRPC · TypeORM</sub>
