@@ -1,71 +1,82 @@
-<h1 align="center">Hi, I'm Phan Chí Bảo 👋</h1>
-<p align="center"><b>Full-stack Developer</b> · React · NestJS · GraphQL · PostgreSQL · Ho Chi Minh City, Vietnam</p>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/phanchibao12345"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:bao214369@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://phchbao.github.io"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f4f8a,100:2f66d0&height=180&section=header&text=Phan%20Ch%C3%AD%20B%E1%BA%A3o&fontSize=42&fontColor=ffffff&desc=Full-stack%20Developer&descAlignY=70&animation=fadeIn" alt="Phan Chí Bảo — Full-stack Developer">
 </p>
 
-## About me
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F66D0&center=true&vCenter=true&width=600&lines=React+%C2%B7+NestJS+%C2%B7+GraphQL+%C2%B7+PostgreSQL;Manufacturing+ERP%2C+MES+and+WMS;Spec-first+with+AI+coding+tools" alt="React · NestJS · GraphQL · PostgreSQL">
+</p>
 
-- 💼 Full-stack developer with 1+ year on manufacturing ERP, MES and WMS systems for foreign clients.
-- 🤝 Work closely with BA and QA from requirements to release.
-- 🤖 Use AI coding tools (Claude Code, OpenSpec, Spec Kit, MCP) in a spec-first process.
-- 🌱 Currently learning: <!-- e.g. GraphQL Federation (Apollo) -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/phanchibao12345"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:bao214369@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://phchbao.github.io"><img src="https://img.shields.io/badge/Portfolio-24292F?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+</p>
 
-## Tech stack
+## 👋 About me
 
-**Frontend**
+```ts
+const bao = {
+  role: "Full-stack Developer",
+  location: "Ho Chi Minh City, Vietnam",
+  experience: "1+ year on manufacturing ERP, MES and WMS systems for foreign clients",
+  stack: ["React", "NestJS", "GraphQL", "PostgreSQL"],
+  workflow: "Close work with BA & QA, spec-first with AI coding tools",
+  learning: ["GraphQL Federation (Apollo)", "Claude API"],
+};
+```
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Ant Design](https://img.shields.io/badge/Ant%20Design-0170FE?style=flat&logo=antdesign&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
-![Apollo Client](https://img.shields.io/badge/Apollo%20Client-311C87?style=flat&logo=apollographql&logoColor=white)
+## 🛠️ Tech stack
 
-**Backend & Database**
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,ts,nextjs,vite,tailwind,nodejs,nestjs,graphql,postgres,jest,vitest,playwright,postman,gitlab,figma&perline=8" alt="Tech stack icons">
+</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat&logo=google&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat&logo=typeorm&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Ant%20Design-0170FE?style=flat-square&logo=antdesign&logoColor=white" alt="Ant Design">
+  <img src="https://img.shields.io/badge/Apollo%20Client-311C87?style=flat-square&logo=apollographql&logoColor=white" alt="Apollo Client">
+  <img src="https://img.shields.io/badge/gRPC-244C5A?style=flat-square" alt="gRPC">
+  <img src="https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white" alt="TypeORM">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/OpenSpec-24292F?style=flat-square" alt="OpenSpec">
+  <img src="https://img.shields.io/badge/MCP-24292F?style=flat-square" alt="MCP">
+</p>
 
-**Testing & Tools**
+## 🚀 Featured projects
 
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat&logo=vitest&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat&logo=jest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat&logo=gitlab&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
+<!-- Replace the sample cards once a project is public: name + one-line description + stack. -->
 
-## Featured projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/phchbao/project-name">project-name</a></h3>
+      <p>One-line description of what it does.</p>
+      <p><code>React</code> <code>NestJS</code> <code>PostgreSQL</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Coming soon</h3>
+      <p>Next project in progress.</p>
+      <p><code>TypeScript</code></p>
+    </td>
+  </tr>
+</table>
 
-<!-- Fill one row per project once it is public. Keep the description to one line: what it does + main stack. -->
+## 📚 Learning notes & certifications
 
-| Project | What it is | Stack |
-|---|---|---|
-| [project-name](https://github.com/phchbao/project-name) | One-line description | React · NestJS · PostgreSQL |
-| _Coming soon_ | | |
+| Course | Provider | Notes | Status |
+|---|---|---|---|
+| Graph Developer | Apollo GraphQL | [notes](https://github.com/phchbao/learning-notes/tree/main/apollo-graphql) | 🟡 In progress |
+| Building with the Claude API | Anthropic Academy | [notes](https://github.com/phchbao/learning-notes/tree/main/claude-api) | 🟡 In progress |
 
-## Learning notes & certifications
+## 📊 GitHub stats
 
-<!-- Link each course summary to its folder in a notes repo, e.g. https://github.com/phchbao/learning-notes -->
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=phchbao&show_icons=true&hide_border=true&theme=transparent&title_color=2f66d0&icon_color=2f66d0" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phchbao&layout=compact&hide_border=true&theme=transparent&title_color=2f66d0" alt="Top languages">
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=phchbao&hide_border=true&theme=transparent&ring=2f66d0&fire=2f66d0&currStreakLabel=2f66d0" alt="GitHub streak">
+</p>
 
-| Course | Notes | Status |
-|---|---|---|
-| Apollo GraphQL — Graph Developer | [notes](https://github.com/phchbao/learning-notes/tree/main/apollo-graphql) | In progress |
-| Anthropic Academy — Building with the Claude API | [notes](https://github.com/phchbao/learning-notes/tree/main/claude-api) | In progress |
-
-## GitHub stats
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=phchbao&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=phchbao&layout=compact&hide_border=true" alt="Top languages">
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f4f8a,100:2f66d0&height=100&section=footer" alt="">
 </p>
