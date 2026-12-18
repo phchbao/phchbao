@@ -8,6 +8,15 @@ I build both the screens and the services behind them, and work closely with BA 
 - 🌱 Learning GraphQL Federation (Apollo) and the Claude API — notes in [learning-notes](https://github.com/phchbao/learning-notes)
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/phanchibao12345) or at bao214369@gmail.com
 
+#### 🚀 Latest projects
+
+<!-- LATEST-PROJECTS:START -->
+<a href="https://github.com/phchbao/tiaui"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=phchbao&repo=tiaui&hide_border=true&description_lines_count=2" alt="tiaui"></a>
+<a href="https://github.com/phchbao/Troso"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=phchbao&repo=Troso&hide_border=true&description_lines_count=2" alt="Troso"></a>
+<a href="https://github.com/phchbao/learning-notes"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=phchbao&repo=learning-notes&hide_border=true&description_lines_count=2" alt="learning-notes"></a>
+<a href="https://github.com/phchbao/aisoulmate"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=phchbao&repo=aisoulmate&hide_border=true&description_lines_count=2" alt="aisoulmate"></a>
+<!-- LATEST-PROJECTS:END -->
+
 #### Frontend
 
 <a href="https://react.dev" target="_blank"><img src="https://skillicons.dev/icons?i=react&theme=light" height="40" alt="React" title="React"></a>
